@@ -112,3 +112,24 @@ At the same time, GitHub fosters transparency, shared authorship, and reproducib
 
 So together, APIs, GitHub, and open-source infrastructures form an essential triad in contemporary Information Science that will enable researchers to develop new ideas, technologies, and in my case wellbeing frameworks grounded in transparency, collaboration, and human meaning-making which I also with a BA in philosophy highly support and trust that if well developed and used it will contribute to an exciting future of new innovative and creative wellbeing creations that in the end will balance humans thriving in a world rapidly expanding the ***Tech World***.
 
+---
+
+## 8. References
+
+Smuths, S. (2025). Digital Technologies in the Humanities: Lecture slides. Aarhus University.
+
+Williams, A. (2025). Digital Technologies in the Humanities: Lecture slides. Aarhus University.
+
+The Programming Historian. (2023). Digital tools for humanities. https://programminghistorian.org
+
+Chacon, S., & Straub, B. (2014). Pro Git (2nd ed.). Apress.
+
+GitHub. (2024). GitHub documentation. https://docs.github.com
+
+OpenAI. (2024). OpenAI API documentation. https://platform.openai.com/docs
+
+Fitzpatrick, K. (2019). Generous thinking: A radical approach to saving the university. Johns Hopkins University Press.
+
+Frontoni, E., Paolanti, M., Migliorelli, L., Pietrini, R., & Asimakopoulos, S. (2024). Editorial: Artificial intelligence: The new frontier in digital humanities. Frontiers in Computer Science, 6, 1529826.
+
+Emé, C. (2025). WellBeEmé Business Bible.
